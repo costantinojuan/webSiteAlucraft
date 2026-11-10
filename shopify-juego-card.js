@@ -92,6 +92,42 @@
     return fallback;
   }
 
+  function styleOptionName(prod) {
+    var options = optionsOf(prod);
+    for (var i = 0; i < options.length; i++) {
+      if (normalize(options[i].name) === "respaldo") return options[i].name;
+    }
+    return "";
+  }
+
+  function inclinadaValue(prod, optionName) {
+    var options = optionsOf(prod);
+    for (var i = 0; i < options.length; i++) {
+      if (options[i].name !== optionName) continue;
+      var values = options[i].values || [];
+      for (var v = 0; v < values.length; v++) {
+        var label = optionLabel(values[v]);
+        if (normalize(label).indexOf("inclin") >= 0) return label;
+      }
+    }
+    return "Inclinado";
+  }
+
+  function imageVariant(prod, variant) {
+    if (!prod || !variant) return variant;
+    var map = optionMap(variant);
+    var styleName = styleOptionName(prod);
+    if (!styleName) return variant;
+    if (normalize(map[styleName]).indexOf("recto") === -1) return variant;
+    var wanted = {};
+    for (var name in map) {
+      if (!Object.prototype.hasOwnProperty.call(map, name)) continue;
+      wanted[name] = map[name];
+    }
+    wanted[styleName] = inclinadaValue(prod, styleName);
+    return findVariant(prod, wanted) || variant;
+  }
+
   function productImage(prod, width) {
     if (!prod) return "";
     if (prod.images && prod.images.length) {
@@ -113,11 +149,19 @@
     return "$ " + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
   }
 
+  // Descuento solo del Set, transferencia o efectivo (el precio Shopify = cuotas).
+  var SET_CASH_OFF = 0.25;
+
+  function cashPrice(amount) {
+    return Math.round((Number(amount) || 0) * (1 - SET_CASH_OFF));
+  }
+
   function renderHeroPrice() {
     var box = document.getElementById("heroPrice");
     var amountEl = document.getElementById("heroPriceAmount");
     var labelEl = document.getElementById("heroPriceLabel");
     var prefixEl = document.getElementById("heroPricePrefix");
+    var noteEl = box && box.querySelector(".heroPriceNote");
     if (!box || !amountEl) return;
     if (!juegoProduct || !juegoProduct.variants || !juegoProduct.variants.length) {
       box.hidden = true;
@@ -135,9 +179,15 @@
     }
     var min = Math.min.apply(null, prices);
     var max = Math.max.apply(null, prices);
-    if (labelEl) labelEl.textContent = juegoProduct.title || "";
+    if (labelEl) labelEl.textContent = "Transferencia o efectivo · 25% off";
     if (prefixEl) prefixEl.hidden = min === max;
-    amountEl.textContent = formatARS(min);
+    amountEl.textContent = formatARS(cashPrice(min));
+    if (noteEl) {
+      noteEl.textContent =
+        min === max
+          ? "o " + formatARS(min) + " en 6 cuotas"
+          : "o desde " + formatARS(min) + " en 6 cuotas";
+    }
     box.hidden = false;
   }
 
@@ -536,7 +586,7 @@
     juegoQty = clampQty(juegoQty, variant);
     var available = canBuy(variant);
     var price = variantPrice(variant);
-    var img = variantImage(variant, productImage(juegoProduct, 1100), 1100);
+    var img = variantImage(imageVariant(juegoProduct, variant), productImage(juegoProduct, 1100), 1100);
     var html = "";
     html += '<div class="juegoBuyMedia">';
     html += '<img src="' + img + '" alt="Juego de Living Exterior" width="1100" height="1100" decoding="async" fetchpriority="high">';
@@ -579,7 +629,7 @@
       card.quantity = clampQty(card.quantity, variant);
       var available = canBuy(variant);
       var price = variantPrice(variant);
-      var img = variantImage(variant, productImage(card.product, 700), 700);
+      var img = variantImage(imageVariant(card.product, variant), productImage(card.product, 700), 700);
       html += '<form class="piezaCard" data-piece="' + i + '">';
       html +=
         '<div class="piezaCardMedia"><img src="' +
