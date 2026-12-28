@@ -1,5 +1,5 @@
 const TO_DEFAULT = "Alucraft <craft.aluminio@gmail.com>";
-const FROM_DEFAULT = "Alucraft <beth.t@example.com>";
+const FROM_DEFAULT = "Alucraft <web@notificaciones.alucraft.com.ar>";
 const RESEND_URL = "https://api.resend.com/emails";
 const MIN_FILL_SECONDS = 3;
 const MAX_FILL_SECONDS = 6 * 60 * 60;
