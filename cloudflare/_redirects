@@ -1,0 +1,28 @@
+# Solo redirecciones 301. Las URLs públicas se sirven como carpetas o archivos reales,
+# porque un rewrite 200 en Pages termina mostrando la ruta interna del archivo.
+/index.html / 301
+/pagina2/pergolas.html /pergolas/ 301
+/pagina2/pergolas /pergolas/ 301
+/pagina3/mobiliarioExterior.html / 301
+/pagina3 / 301
+/pagina3/ / 301
+/mobiliarioExterior / 301
+/mobiliarioExterior/ / 301
+/pagina4/contacto.html /contacto/ 301
+/pagina4/contacto /contacto/ 301
+/pagina5/preguntas.html /preguntas-frecuentes/ 301
+/pagina5/preguntas /preguntas-frecuentes/ 301
+/pagina6/iluminacion.html /iluminacion/ 301
+/pagina6/iluminacion /iluminacion/ 301
+/pagina6/producto.html /iluminacion/ 301
+/pagina6/producto /iluminacion/ 301
+/armado/armado.html /armado/ 301
+/armado/sillon-1-cuerpo.html /armado/sillon-1-cuerpo 301
+/armado/sillon-3-cuerpos.html /armado/sillon-3-cuerpos 301
+/armado/mesa-ratona.html /armado/mesa-ratona 301
+/armado/reposera.html /armado/reposera 301
+/catalogo/mobiliario.html /catalogo/ 301
+/catalogo/mobiliario /catalogo/ 301
+/catalogo /catalogo/ 301
+/armado /armado/ 301
+/gracias.html /gracias 301

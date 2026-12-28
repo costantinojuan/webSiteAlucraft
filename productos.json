@@ -1,0 +1,626 @@
+{
+  "whatsapp": "5491132122439",
+  "extraidoEl": "2026-12-28",
+  "moneda": "ARS",
+  "descuentoTransferenciaSet": 0.25,
+  "notas": [
+    "Precios de mobiliario copiados de Shopify el 2026-12-28. El de la ficha es el precio de lista.",
+    "El hero del set muestra ese precio con el descuento de transferencia o efectivo.",
+    "No hay stock en este archivo. El sitio no consulta ni muestra disponibilidad.",
+    "Si un dato dice pendiente de confirmación, no estaba en Shopify.",
+    "Antes de publicar, completar: medidas del Juego de Living Exterior, medidas de la Reposera, y medidas y precio del Poste Alto y del Poste Bajo."
+  ],
+  "pendienteAntesDePublicar": [
+    "Juego de Living Exterior: medidas",
+    "Reposera: medidas",
+    "Poste Alto: medidas y precio",
+    "Poste Bajo: medidas y precio"
+  ],
+  "productos": [
+    {
+      "grupo": "mobiliario",
+      "rol": "set",
+      "nombre": "Juego de Living Exterior",
+      "nombreShopify": "Juego living exterior",
+      "handle": "juego-living-exterior",
+      "idShopify": "7842687025230",
+      "textoTarjeta": "2 sillones de 1 cuerpo, 1 sillón de 3 cuerpos y mesa ratona — el conjunto para tu terraza.",
+      "descripcion": "Incluye 1 Sillón 3 cuerpos 2 Sillones 1 cuerpo 1 Mesa ratona",
+      "medidas": {
+        "estado": "pendiente de confirmación",
+        "textoOriginal": "Incluye 1 Sillón 3 cuerpos 2 Sillones 1 cuerpo 1 Mesa ratona"
+      },
+      "precioLista": 5100000,
+      "precioEstado": "confirmado",
+      "opciones": [
+        {
+          "nombre": "Color",
+          "valores": [
+            "Negro Microtexturado",
+            "Arena"
+          ]
+        },
+        {
+          "nombre": "Almohadones",
+          "valores": [
+            "Gris oscuro",
+            "Beige",
+            "Tostado"
+          ]
+        },
+        {
+          "nombre": "Respaldo",
+          "valores": [
+            "Inclinado",
+            "Recto"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "titulo": "Negro Microtexturado / Gris oscuro / Inclinado",
+          "opciones": {
+            "Color": "Negro Microtexturado",
+            "Almohadones": "Gris oscuro",
+            "Respaldo": "Inclinado"
+          },
+          "precio": 5100000,
+          "imagen": "/productos/img/juego-Juego_living_NEGRO-GRIS.png"
+        },
+        {
+          "titulo": "Negro Microtexturado / Gris oscuro / Recto",
+          "opciones": {
+            "Color": "Negro Microtexturado",
+            "Almohadones": "Gris oscuro",
+            "Respaldo": "Recto"
+          },
+          "precio": 5100000,
+          "imagen": "/productos/img/juego-Juego_living_NEGRO-GRIS.png"
+        },
+        {
+          "titulo": "Negro Microtexturado / Beige / Inclinado",
+          "opciones": {
+            "Color": "Negro Microtexturado",
+            "Almohadones": "Beige",
+            "Respaldo": "Inclinado"
+          },
+          "precio": 5100000,
+          "imagen": "/productos/img/juego-Juego_living_NEGRO-BEIGE.png"
+        },
+        {
+          "titulo": "Negro Microtexturado / Beige / Recto",
+          "opciones": {
+            "Color": "Negro Microtexturado",
+            "Almohadones": "Beige",
+            "Respaldo": "Recto"
+          },
+          "precio": 5100000,
+          "imagen": "/productos/img/juego-Juego_living_NEGRO-GRIS.png"
+        },
+        {
+          "titulo": "Arena / Beige / Inclinado",
+          "opciones": {
+            "Color": "Arena",
+            "Almohadones": "Beige",
+            "Respaldo": "Inclinado"
+          },
+          "precio": 5100000,
+          "imagen": "/productos/img/juego-Juego_living_ARENA-BEIGE.png"
+        },
+        {
+          "titulo": "Arena / Beige / Recto",
+          "opciones": {
+            "Color": "Arena",
+            "Almohadones": "Beige",
+            "Respaldo": "Recto"
+          },
+          "precio": 5100000,
+          "imagen": "/productos/img/juego-Juego_living_NEGRO-GRIS.png"
+        },
+        {
+          "titulo": "Arena / Tostado / Inclinado",
+          "opciones": {
+            "Color": "Arena",
+            "Almohadones": "Tostado",
+            "Respaldo": "Inclinado"
+          },
+          "precio": 5100000,
+          "imagen": "/productos/img/juego-Juego_living_ARENA-TOSTADO.png"
+        },
+        {
+          "titulo": "Arena / Tostado / Recto",
+          "opciones": {
+            "Color": "Arena",
+            "Almohadones": "Tostado",
+            "Respaldo": "Recto"
+          },
+          "precio": 5100000,
+          "imagen": "/productos/img/juego-Juego_living_NEGRO-GRIS.png"
+        }
+      ],
+      "badge": "El set completo"
+    },
+    {
+      "grupo": "mobiliario",
+      "rol": "pieza",
+      "nombre": "Sillón 1 Cuerpo",
+      "nombreShopify": "Sillon 1 Cuerpo",
+      "handle": "sillon-1-cuerpo",
+      "idShopify": "7840729497678",
+      "textoTarjeta": "Aluminio microtexturado, negro o arena.",
+      "descripcion": "Medidas(cm) Ancho : 80 Profundidad: 80 Altura total: 75 Altura asiento: 40 Altura respaldo 52 Altura apoyabrazos: 55",
+      "medidas": {
+        "estado": "confirmado",
+        "unidad": "cm",
+        "textoOriginal": "Medidas(cm) Ancho : 80 Profundidad: 80 Altura total: 75 Altura asiento: 40 Altura respaldo 52 Altura apoyabrazos: 55",
+        "ancho": 80,
+        "profundidad": 80,
+        "alturaTotal": 75,
+        "alturaAsiento": 40,
+        "alturaRespaldo": 52,
+        "alturaApoyabrazos": 55
+      },
+      "precioLista": 1167000,
+      "precioEstado": "confirmado",
+      "opciones": [
+        {
+          "nombre": "Color",
+          "valores": [
+            "Arena",
+            "Negro Microtexturado"
+          ]
+        },
+        {
+          "nombre": "Almohadones",
+          "valores": [
+            "Beige",
+            "Tostado",
+            "Gris oscuro"
+          ]
+        },
+        {
+          "nombre": "Respaldo",
+          "valores": [
+            "Inclinado",
+            "Recto"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "titulo": "Arena / Beige / Inclinado",
+          "opciones": {
+            "Color": "Arena",
+            "Almohadones": "Beige",
+            "Respaldo": "Inclinado"
+          },
+          "precio": 1167000,
+          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_ARENA-BEIGE.png"
+        },
+        {
+          "titulo": "Arena / Beige / Recto",
+          "opciones": {
+            "Color": "Arena",
+            "Almohadones": "Beige",
+            "Respaldo": "Recto"
+          },
+          "precio": 1167000,
+          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_ARENA-BEIGE.png"
+        },
+        {
+          "titulo": "Arena / Tostado / Inclinado",
+          "opciones": {
+            "Color": "Arena",
+            "Almohadones": "Tostado",
+            "Respaldo": "Inclinado"
+          },
+          "precio": 1167000,
+          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_ARENA-TOSTADO.png"
+        },
+        {
+          "titulo": "Arena / Tostado / Recto",
+          "opciones": {
+            "Color": "Arena",
+            "Almohadones": "Tostado",
+            "Respaldo": "Recto"
+          },
+          "precio": 1167000,
+          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_ARENA-BEIGE.png"
+        },
+        {
+          "titulo": "Negro Microtexturado / Beige / Inclinado",
+          "opciones": {
+            "Color": "Negro Microtexturado",
+            "Almohadones": "Beige",
+            "Respaldo": "Inclinado"
+          },
+          "precio": 1167000,
+          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_NEGRO-BEIGE.png"
+        },
+        {
+          "titulo": "Negro Microtexturado / Beige / Recto",
+          "opciones": {
+            "Color": "Negro Microtexturado",
+            "Almohadones": "Beige",
+            "Respaldo": "Recto"
+          },
+          "precio": 1167000,
+          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_ARENA-BEIGE.png"
+        },
+        {
+          "titulo": "Negro Microtexturado / Gris oscuro / Inclinado",
+          "opciones": {
+            "Color": "Negro Microtexturado",
+            "Almohadones": "Gris oscuro",
+            "Respaldo": "Inclinado"
+          },
+          "precio": 1167000,
+          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_NEGRO-GRIS.png"
+        },
+        {
+          "titulo": "Negro Microtexturado / Gris oscuro / Recto",
+          "opciones": {
+            "Color": "Negro Microtexturado",
+            "Almohadones": "Gris oscuro",
+            "Respaldo": "Recto"
+          },
+          "precio": 1167000,
+          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_ARENA-BEIGE.png"
+        }
+      ]
+    },
+    {
+      "grupo": "mobiliario",
+      "rol": "pieza",
+      "nombre": "Sillón 3 Cuerpos",
+      "nombreShopify": "Sillon 3 Cuerpos",
+      "handle": "sillon-3-cuerpos",
+      "idShopify": "7842184069198",
+      "textoTarjeta": "Aluminio microtexturado, negro o arena.",
+      "descripcion": "Medidas(cm) Ancho : 200 Profundidad: 80 Altura total: 75 Altura asiento: 40 Altura respaldo 52 Altura apoyabrazos: 55",
+      "medidas": {
+        "estado": "confirmado",
+        "unidad": "cm",
+        "textoOriginal": "Medidas(cm) Ancho : 200 Profundidad: 80 Altura total: 75 Altura asiento: 40 Altura respaldo 52 Altura apoyabrazos: 55",
+        "ancho": 200,
+        "profundidad": 80,
+        "alturaTotal": 75,
+        "alturaAsiento": 40,
+        "alturaRespaldo": 52,
+        "alturaApoyabrazos": 55
+      },
+      "precioLista": 2170000,
+      "precioEstado": "confirmado",
+      "opciones": [
+        {
+          "nombre": "Color",
+          "valores": [
+            "Arena",
+            "Negro Microtexturado"
+          ]
+        },
+        {
+          "nombre": "Almohadones",
+          "valores": [
+            "Beige",
+            "Tostado",
+            "Gris oscuro"
+          ]
+        },
+        {
+          "nombre": "Respaldo",
+          "valores": [
+            "Inclinado",
+            "Recto"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "titulo": "Arena / Beige / Inclinado",
+          "opciones": {
+            "Color": "Arena",
+            "Almohadones": "Beige",
+            "Respaldo": "Inclinado"
+          },
+          "precio": 2170000,
+          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_ARENA-BEIGE.png"
+        },
+        {
+          "titulo": "Arena / Beige / Recto",
+          "opciones": {
+            "Color": "Arena",
+            "Almohadones": "Beige",
+            "Respaldo": "Recto"
+          },
+          "precio": 2170000,
+          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_ARENA-BEIGE.png"
+        },
+        {
+          "titulo": "Arena / Tostado / Inclinado",
+          "opciones": {
+            "Color": "Arena",
+            "Almohadones": "Tostado",
+            "Respaldo": "Inclinado"
+          },
+          "precio": 2170000,
+          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_ARENA-TOSTADO.png"
+        },
+        {
+          "titulo": "Arena / Tostado / Recto",
+          "opciones": {
+            "Color": "Arena",
+            "Almohadones": "Tostado",
+            "Respaldo": "Recto"
+          },
+          "precio": 2170000,
+          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_ARENA-BEIGE.png"
+        },
+        {
+          "titulo": "Negro Microtexturado / Beige / Inclinado",
+          "opciones": {
+            "Color": "Negro Microtexturado",
+            "Almohadones": "Beige",
+            "Respaldo": "Inclinado"
+          },
+          "precio": 2170000,
+          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_NEGRO-BEIGE.png"
+        },
+        {
+          "titulo": "Negro Microtexturado / Beige / Recto",
+          "opciones": {
+            "Color": "Negro Microtexturado",
+            "Almohadones": "Beige",
+            "Respaldo": "Recto"
+          },
+          "precio": 2170000,
+          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_ARENA-BEIGE.png"
+        },
+        {
+          "titulo": "Negro Microtexturado / Gris oscuro / Inclinado",
+          "opciones": {
+            "Color": "Negro Microtexturado",
+            "Almohadones": "Gris oscuro",
+            "Respaldo": "Inclinado"
+          },
+          "precio": 2170000,
+          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_NEGRO-GRIS.png"
+        },
+        {
+          "titulo": "Negro Microtexturado / Gris oscuro / Recto",
+          "opciones": {
+            "Color": "Negro Microtexturado",
+            "Almohadones": "Gris oscuro",
+            "Respaldo": "Recto"
+          },
+          "precio": 2170000,
+          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_ARENA-BEIGE.png"
+        }
+      ]
+    },
+    {
+      "grupo": "mobiliario",
+      "rol": "pieza",
+      "nombre": "Reposera",
+      "nombreShopify": "Reposera",
+      "handle": "reposera",
+      "idShopify": "7842184888398",
+      "textoTarjeta": "Reclinable, estructura liviana y resistente.",
+      "descripcion": "Medidas",
+      "medidas": {
+        "estado": "pendiente de confirmación",
+        "textoOriginal": "Medidas"
+      },
+      "precioLista": 1520000,
+      "precioEstado": "confirmado",
+      "opciones": [
+        {
+          "nombre": "Color",
+          "valores": [
+            "Arena",
+            "Negro Microtexturado"
+          ]
+        },
+        {
+          "nombre": "Almohadones",
+          "valores": [
+            "Gris oscuro",
+            "Beige",
+            "Tostado"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "titulo": "Arena / Beige",
+          "opciones": {
+            "Color": "Arena",
+            "Almohadones": "Beige"
+          },
+          "precio": 1520000,
+          "imagen": "/productos/img/reposera-reposera-arena-beige_84888c46-c3c9-4c98-b55d-9825ffe8cc6d.jpg"
+        },
+        {
+          "titulo": "Arena / Tostado",
+          "opciones": {
+            "Color": "Arena",
+            "Almohadones": "Tostado"
+          },
+          "precio": 1520000,
+          "imagen": "/productos/img/reposera-Reposera_ARENA-TOSTADO_8a08edd9-b158-426b-999b-f6b379083719.png"
+        },
+        {
+          "titulo": "Negro Microtexturado / Gris oscuro",
+          "opciones": {
+            "Color": "Negro Microtexturado",
+            "Almohadones": "Gris oscuro"
+          },
+          "precio": 1520000,
+          "imagen": "/productos/img/reposera-Reposera_NEGRA-GRIS.png"
+        },
+        {
+          "titulo": "Negro Microtexturado / Beige",
+          "opciones": {
+            "Color": "Negro Microtexturado",
+            "Almohadones": "Beige"
+          },
+          "precio": 1520000,
+          "imagen": "/productos/img/reposera-Reposera_NEGRA-BEIGE_cd491743-994d-420e-a20a-2dd9c1f6dc76.png"
+        }
+      ]
+    },
+    {
+      "grupo": "mobiliario",
+      "rol": "pieza",
+      "nombre": "Mesa Ratona",
+      "nombreShopify": "Mesa ratona",
+      "handle": "mesa-ratona",
+      "idShopify": "7842184167502",
+      "textoTarjeta": "Tapa de aluminio, apta intemperie.",
+      "descripcion": "Medidas(cm) Ancho : 120 Profundidad: 60 Altura total: 40",
+      "medidas": {
+        "estado": "confirmado",
+        "unidad": "cm",
+        "textoOriginal": "Medidas(cm) Ancho : 120 Profundidad: 60 Altura total: 40",
+        "ancho": 120,
+        "profundidad": 60,
+        "alturaTotal": 40
+      },
+      "precioLista": 645000,
+      "precioEstado": "confirmado",
+      "opciones": [
+        {
+          "nombre": "Color",
+          "valores": [
+            "Arena",
+            "Negro Microtexturado"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "titulo": "Arena",
+          "opciones": {
+            "Color": "Arena"
+          },
+          "precio": 645000,
+          "imagen": "/productos/img/mesa-Mesa_ratona_BEIGE.png"
+        },
+        {
+          "titulo": "Negro Microtexturado",
+          "opciones": {
+            "Color": "Negro Microtexturado"
+          },
+          "precio": 645000,
+          "imagen": "/productos/img/mesa-Mesa_ratona_NEGRA.png"
+        }
+      ]
+    },
+    {
+      "grupo": "iluminacion",
+      "rol": "luminaria",
+      "nombre": "Poste Alto",
+      "nombreShopify": "Poste Alto",
+      "handle": "poste-alto",
+      "idShopify": "8154920058958",
+      "textoTarjeta": "Poste de iluminación exterior. Ideal para caminos, jardines y accesos.",
+      "descripcion": "Poste de iluminación exterior. Ideal para caminos, jardines y accesos.",
+      "medidas": {
+        "estado": "pendiente de confirmación",
+        "textoOriginal": ""
+      },
+      "precioLista": null,
+      "precioEstado": "pendiente de confirmación",
+      "precioNota": "En Shopify el precio figuraba en 0. No se muestra hasta confirmarlo.",
+      "opciones": [
+        {
+          "nombre": "Color",
+          "valores": [
+            "Arena",
+            "Blanco Microtexturado",
+            "Negro Microtexturado"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "titulo": "Arena",
+          "opciones": {
+            "Color": "Arena"
+          },
+          "precio": null,
+          "imagen": "/pagina6/multimedia/poste-alto-arena.webp"
+        },
+        {
+          "titulo": "Blanco Microtexturado",
+          "opciones": {
+            "Color": "Blanco Microtexturado"
+          },
+          "precio": null,
+          "imagen": "/pagina6/multimedia/poste-alto-blanco.webp"
+        },
+        {
+          "titulo": "Negro Microtexturado",
+          "opciones": {
+            "Color": "Negro Microtexturado"
+          },
+          "precio": null,
+          "imagen": "/pagina6/multimedia/poste-alto-negro.webp"
+        }
+      ]
+    },
+    {
+      "grupo": "iluminacion",
+      "rol": "luminaria",
+      "nombre": "Poste Bajo",
+      "nombreShopify": "Poste Bajo",
+      "handle": "poste-bajo",
+      "idShopify": "8154921304142",
+      "textoTarjeta": "Poste de iluminación exterior de menor altura. Ideal para bordes, jardines y accesos.",
+      "descripcion": "Poste de iluminación exterior de menor altura. Ideal para bordes de caminos, jardines y accesos. Se instala en exterior, generalmente en varios puntos para marcar el recorrido.",
+      "medidas": {
+        "estado": "pendiente de confirmación",
+        "textoOriginal": ""
+      },
+      "precioLista": null,
+      "precioEstado": "pendiente de confirmación",
+      "precioNota": "En Shopify el precio figuraba en 0. No se muestra hasta confirmarlo.",
+      "opciones": [
+        {
+          "nombre": "Color",
+          "valores": [
+            "Arena",
+            "Negro Microtexturado",
+            "Blanco Microtexturado"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "titulo": "Arena",
+          "opciones": {
+            "Color": "Arena"
+          },
+          "precio": null,
+          "imagen": "/pagina6/multimedia/poste-bajo-arena.webp"
+        },
+        {
+          "titulo": "Negro Microtexturado",
+          "opciones": {
+            "Color": "Negro Microtexturado"
+          },
+          "precio": null,
+          "imagen": "/pagina6/multimedia/poste-bajo-negro.webp"
+        },
+        {
+          "titulo": "Blanco Microtexturado",
+          "opciones": {
+            "Color": "Blanco Microtexturado"
+          },
+          "precio": null,
+          "imagen": "/pagina6/multimedia/poste-bajo-blanco.webp"
+        }
+      ]
+    }
+  ]
+}

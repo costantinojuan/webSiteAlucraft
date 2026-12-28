@@ -1,0 +1,5 @@
+# Sitio estático + función de contacto. No publica solo.
+# Vista previa local: ./scripts/preparar-cloudflare.sh && npx wrangler pages dev dist
+name = "alucraft"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-28"

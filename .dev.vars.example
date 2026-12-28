@@ -1,0 +1,5 @@
+# Copiá este archivo como .dev.vars para probar el envío en local.
+# No subas .dev.vars al repositorio.
+RESEND_API_KEY=
+CONTACT_TO=Alucraft <craft.aluminio@gmail.com>
+CONTACT_FROM=Alucraft <beth.t@example.com>

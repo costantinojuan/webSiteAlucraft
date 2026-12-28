@@ -1,6 +1,8 @@
 # Secretos (no subir al repo)
 config.mail.php
 error_log
+.dev.vars
+.wrangler/
 
 # macOS
 .DS_Store
@@ -8,6 +10,7 @@ error_log
 
 # Paquete de subida a hosting (se regenera)
 alucraft-web.zip
+dist/
 config-mail-nPower.zip
 
 # BMAD

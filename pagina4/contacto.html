@@ -65,7 +65,6 @@
                   </a>
                </li>
             </ul>
-            <div id="navCartToggle" class="navCartToggle" aria-label="Carrito"></div>
             <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-controls="navMenu" aria-expanded="false">
             <span></span>
             <span></span>
@@ -78,7 +77,7 @@
             <div class="contact-form-container">
                <h2>Formulario de Contacto</h2>
                <p class="form-intro">Contanos tu proyecto. Respondemos en menos de 24 hs.</p>
-               <form action="/enviar.php" method="POST" class="contact-form" id="contactForm" novalidate>
+               <form action="/api/contacto" method="POST" class="contact-form" id="contactForm" novalidate>
                   <label for="name">Nombre</label>
                   <input type="text" id="name" name="name" autocomplete="name" minlength="2" maxlength="80" required>
                   <label for="telefono">Teléfono</label>
@@ -143,6 +142,5 @@
       </div>
       <script src="/nav.js"></script>
       <script src="/pagina4/script.js"></script>
-      <script src="/shopify-global.js?v=navcart5"></script>
    </body>
 </html>
