@@ -19,3 +19,15 @@
 - source_spec: `_bmad-output/implementation-artifacts/spec-titulo-terminaciones-overlay.md`
   summary: DESIGN.md y EXPERIENCE.md del run UX 2026-08-24 están vacíos (solo frontmatter).
   evidence: Preexistente; la auditoría vive en auditoria-ux-ui.md. Este overlay se ancló a esa auditoría, no a los spines.
+
+- source_spec: `_bmad-output/implementation-artifacts/spec-actualizar-precios-pagina.md`
+  summary: La home anuncia envío gratis y la FAQ dice que el costo de envío se confirma por WhatsApp.
+  evidence: Preexistente; la actualización de precios no tocó envíos. `index.html` mantiene “Envío gratis a todo el país” y `pagina5/preguntas.html` dice que el costo se confirma por WhatsApp.
+
+- source_spec: `_bmad-output/implementation-artifacts/spec-actualizar-precios-pagina.md`
+  summary: Faltan combinaciones de variantes y algunas fotos no coinciden con la combinación.
+  evidence: Preexistente en `productos.json`: juego y sillones tienen 8 de 12 variantes; la reposera no tiene Arena / Gris oscuro ni Negro / Tostado; varias Recto reusan otra foto.
+
+- source_spec: `_bmad-output/implementation-artifacts/spec-actualizar-precios-pagina.md`
+  summary: No hay tests automatizados que fallen si el hero o las tarjetas vuelven a precios viejos.
+  evidence: El repo no tiene suite de vitrina. La verificación de este cambio fue por invariantes de `productos.json` y revisión manual en el navegador.

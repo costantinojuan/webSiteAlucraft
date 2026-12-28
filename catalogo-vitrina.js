@@ -29,11 +29,6 @@
     return "$ " + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
   }
 
-  function cashPrice(amount) {
-    var off = Number(catalog && catalog.descuentoTransferenciaSet) || 0;
-    return Math.round((Number(amount) || 0) * (1 - off));
-  }
-
   function swatchColor(label) {
     return SWATCH[normalize(label)] || "#d0d0d0";
   }
@@ -154,6 +149,18 @@
     return null;
   }
 
+  function financedOf(variant, prod) {
+    if (variant && typeof variant.precioFinanciado === "number") return variant.precioFinanciado;
+    if (
+      prod &&
+      prod.precioEstado === "confirmado" &&
+      typeof prod.precioFinanciado === "number"
+    ) {
+      return prod.precioFinanciado;
+    }
+    return null;
+  }
+
   function renderHeroPrice() {
     var box = document.getElementById("heroPrice");
     var amountEl = document.getElementById("heroPriceAmount");
@@ -162,9 +169,26 @@
     var noteEl = box && box.querySelector(".heroPriceNote");
     if (!box || !amountEl || !juego) return;
     var prices = [];
+    var financed = [];
     var variants = juego.variantes || [];
     for (var i = 0; i < variants.length; i++) {
-      if (typeof variants[i].precio === "number" && variants[i].precio > 0) prices.push(variants[i].precio);
+      if (typeof variants[i].precio === "number" && variants[i].precio > 0) {
+        prices.push(variants[i].precio);
+        var fin = financedOf(variants[i], juego);
+        if (typeof fin === "number" && fin > 0) financed.push(fin);
+      }
+    }
+    if (
+      !prices.length &&
+      juego.precioEstado === "confirmado" &&
+      typeof juego.precioLista === "number" &&
+      juego.precioLista > 0
+    ) {
+      prices.push(juego.precioLista);
+    }
+    if (!financed.length) {
+      var productFinanced = financedOf(null, juego);
+      if (typeof productFinanced === "number" && productFinanced > 0) financed.push(productFinanced);
     }
     if (!prices.length) {
       box.hidden = true;
@@ -172,13 +196,20 @@
     }
     var min = Math.min.apply(null, prices);
     var max = Math.max.apply(null, prices);
-    var off = Math.round((Number(catalog.descuentoTransferenciaSet) || 0) * 100);
-    if (labelEl) labelEl.textContent = "Transferencia o efectivo · " + off + "% off";
+    if (labelEl) labelEl.textContent = "Contado";
     if (prefixEl) prefixEl.hidden = min === max;
-    amountEl.textContent = formatARS(cashPrice(min));
+    amountEl.textContent = formatARS(min);
     if (noteEl) {
-      noteEl.textContent =
-        min === max ? "o " + formatARS(min) + " en 6 cuotas" : "o desde " + formatARS(min) + " en 6 cuotas";
+      if (!financed.length) {
+        noteEl.textContent = "";
+      } else {
+        var finMin = Math.min.apply(null, financed);
+        var finMax = Math.max.apply(null, financed);
+        noteEl.textContent =
+          finMin === finMax
+            ? "o " + formatARS(finMin) + " en 6 cuotas"
+            : "o desde " + formatARS(finMin) + " en 6 cuotas";
+      }
     }
     box.hidden = false;
   }
@@ -445,7 +476,7 @@
     juegoRoot = document.getElementById("juegoBuy");
     piezasRoot = document.getElementById("piezasBuy");
     if (!juegoRoot && !piezasRoot && !document.getElementById("heroPrice")) return;
-    fetch("/productos.json")
+    fetch("/productos.json?v=precios1")
       .then(function (res) {
         if (!res.ok) throw new Error("catalogo " + res.status);
         return res.json();

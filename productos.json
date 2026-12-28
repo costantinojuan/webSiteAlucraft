@@ -2,10 +2,9 @@
   "whatsapp": "5491132122439",
   "extraidoEl": "2026-12-28",
   "moneda": "ARS",
-  "descuentoTransferenciaSet": 0.25,
   "notas": [
-    "Precios de mobiliario copiados de Shopify el 2026-12-28. El de la ficha es el precio de lista.",
-    "El hero del set muestra ese precio con el descuento de transferencia o efectivo.",
+    "Precios de mobiliario de la lista del 14-10-26, siempre con almohadones.",
+    "La ficha y las tarjetas muestran el precio de contado. El hero muestra el contado y el total financiado a 6 meses.",
     "No hay stock en este archivo. El sitio no consulta ni muestra disponibilidad.",
     "Si un dato dice pendiente de confirmación, no estaba en Shopify.",
     "Antes de publicar, completar: medidas del Juego de Living Exterior, medidas de la Reposera, y medidas y precio del Poste Alto y del Poste Bajo."
@@ -30,7 +29,8 @@
         "estado": "pendiente de confirmación",
         "textoOriginal": "Incluye 1 Sillón 3 cuerpos 2 Sillones 1 cuerpo 1 Mesa ratona"
       },
-      "precioLista": 5100000,
+      "precioLista": 4152393,
+      "precioFinanciado": 5345302,
       "precioEstado": "confirmado",
       "opciones": [
         {
@@ -64,8 +64,9 @@
             "Almohadones": "Gris oscuro",
             "Respaldo": "Inclinado"
           },
-          "precio": 5100000,
-          "imagen": "/productos/img/juego-Juego_living_NEGRO-GRIS.png"
+          "precio": 4152393,
+          "imagen": "/productos/img/juego-Juego_living_NEGRO-GRIS.png",
+          "precioFinanciado": 5345302
         },
         {
           "titulo": "Negro Microtexturado / Gris oscuro / Recto",
@@ -74,8 +75,9 @@
             "Almohadones": "Gris oscuro",
             "Respaldo": "Recto"
           },
-          "precio": 5100000,
-          "imagen": "/productos/img/juego-Juego_living_NEGRO-GRIS.png"
+          "precio": 4152393,
+          "imagen": "/productos/img/juego-Juego_living_NEGRO-GRIS.png",
+          "precioFinanciado": 5345302
         },
         {
           "titulo": "Negro Microtexturado / Beige / Inclinado",
@@ -84,8 +86,9 @@
             "Almohadones": "Beige",
             "Respaldo": "Inclinado"
           },
-          "precio": 5100000,
-          "imagen": "/productos/img/juego-Juego_living_NEGRO-BEIGE.png"
+          "precio": 4152393,
+          "imagen": "/productos/img/juego-Juego_living_NEGRO-BEIGE.png",
+          "precioFinanciado": 5345302
         },
         {
           "titulo": "Negro Microtexturado / Beige / Recto",
@@ -94,8 +97,9 @@
             "Almohadones": "Beige",
             "Respaldo": "Recto"
           },
-          "precio": 5100000,
-          "imagen": "/productos/img/juego-Juego_living_NEGRO-GRIS.png"
+          "precio": 4152393,
+          "imagen": "/productos/img/juego-Juego_living_NEGRO-GRIS.png",
+          "precioFinanciado": 5345302
         },
         {
           "titulo": "Arena / Beige / Inclinado",
@@ -104,8 +108,9 @@
             "Almohadones": "Beige",
             "Respaldo": "Inclinado"
           },
-          "precio": 5100000,
-          "imagen": "/productos/img/juego-Juego_living_ARENA-BEIGE.png"
+          "precio": 4152393,
+          "imagen": "/productos/img/juego-Juego_living_ARENA-BEIGE.png",
+          "precioFinanciado": 5345302
         },
         {
           "titulo": "Arena / Beige / Recto",
@@ -114,8 +119,9 @@
             "Almohadones": "Beige",
             "Respaldo": "Recto"
           },
-          "precio": 5100000,
-          "imagen": "/productos/img/juego-Juego_living_NEGRO-GRIS.png"
+          "precio": 4152393,
+          "imagen": "/productos/img/juego-Juego_living_NEGRO-GRIS.png",
+          "precioFinanciado": 5345302
         },
         {
           "titulo": "Arena / Tostado / Inclinado",
@@ -124,8 +130,9 @@
             "Almohadones": "Tostado",
             "Respaldo": "Inclinado"
           },
-          "precio": 5100000,
-          "imagen": "/productos/img/juego-Juego_living_ARENA-TOSTADO.png"
+          "precio": 4152393,
+          "imagen": "/productos/img/juego-Juego_living_ARENA-TOSTADO.png",
+          "precioFinanciado": 5345302
         },
         {
           "titulo": "Arena / Tostado / Recto",
@@ -134,8 +141,9 @@
             "Almohadones": "Tostado",
             "Respaldo": "Recto"
           },
-          "precio": 5100000,
-          "imagen": "/productos/img/juego-Juego_living_NEGRO-GRIS.png"
+          "precio": 4152393,
+          "imagen": "/productos/img/juego-Juego_living_NEGRO-GRIS.png",
+          "precioFinanciado": 5345302
         }
       ],
       "badge": "El set completo"
@@ -160,7 +168,8 @@
         "alturaRespaldo": 52,
         "alturaApoyabrazos": 55
       },
-      "precioLista": 1167000,
+      "precioLista": 956231,
+      "precioFinanciado": 1230939,
       "precioEstado": "confirmado",
       "opciones": [
         {
@@ -194,8 +203,9 @@
             "Almohadones": "Beige",
             "Respaldo": "Inclinado"
           },
-          "precio": 1167000,
-          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_ARENA-BEIGE.png"
+          "precio": 956231,
+          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_ARENA-BEIGE.png",
+          "precioFinanciado": 1230939
         },
         {
           "titulo": "Arena / Beige / Recto",
@@ -204,8 +214,9 @@
             "Almohadones": "Beige",
             "Respaldo": "Recto"
           },
-          "precio": 1167000,
-          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_ARENA-BEIGE.png"
+          "precio": 956231,
+          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_ARENA-BEIGE.png",
+          "precioFinanciado": 1230939
         },
         {
           "titulo": "Arena / Tostado / Inclinado",
@@ -214,8 +225,9 @@
             "Almohadones": "Tostado",
             "Respaldo": "Inclinado"
           },
-          "precio": 1167000,
-          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_ARENA-TOSTADO.png"
+          "precio": 956231,
+          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_ARENA-TOSTADO.png",
+          "precioFinanciado": 1230939
         },
         {
           "titulo": "Arena / Tostado / Recto",
@@ -224,8 +236,9 @@
             "Almohadones": "Tostado",
             "Respaldo": "Recto"
           },
-          "precio": 1167000,
-          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_ARENA-BEIGE.png"
+          "precio": 956231,
+          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_ARENA-BEIGE.png",
+          "precioFinanciado": 1230939
         },
         {
           "titulo": "Negro Microtexturado / Beige / Inclinado",
@@ -234,8 +247,9 @@
             "Almohadones": "Beige",
             "Respaldo": "Inclinado"
           },
-          "precio": 1167000,
-          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_NEGRO-BEIGE.png"
+          "precio": 956231,
+          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_NEGRO-BEIGE.png",
+          "precioFinanciado": 1230939
         },
         {
           "titulo": "Negro Microtexturado / Beige / Recto",
@@ -244,8 +258,9 @@
             "Almohadones": "Beige",
             "Respaldo": "Recto"
           },
-          "precio": 1167000,
-          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_ARENA-BEIGE.png"
+          "precio": 956231,
+          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_ARENA-BEIGE.png",
+          "precioFinanciado": 1230939
         },
         {
           "titulo": "Negro Microtexturado / Gris oscuro / Inclinado",
@@ -254,8 +269,9 @@
             "Almohadones": "Gris oscuro",
             "Respaldo": "Inclinado"
           },
-          "precio": 1167000,
-          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_NEGRO-GRIS.png"
+          "precio": 956231,
+          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_NEGRO-GRIS.png",
+          "precioFinanciado": 1230939
         },
         {
           "titulo": "Negro Microtexturado / Gris oscuro / Recto",
@@ -264,8 +280,9 @@
             "Almohadones": "Gris oscuro",
             "Respaldo": "Recto"
           },
-          "precio": 1167000,
-          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_ARENA-BEIGE.png"
+          "precio": 956231,
+          "imagen": "/productos/img/sillon-1-Sillon_1_cuerpo_ARENA-BEIGE.png",
+          "precioFinanciado": 1230939
         }
       ]
     },
@@ -289,7 +306,8 @@
         "alturaRespaldo": 52,
         "alturaApoyabrazos": 55
       },
-      "precioLista": 2170000,
+      "precioLista": 1778087,
+      "precioFinanciado": 2288900,
       "precioEstado": "confirmado",
       "opciones": [
         {
@@ -323,8 +341,9 @@
             "Almohadones": "Beige",
             "Respaldo": "Inclinado"
           },
-          "precio": 2170000,
-          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_ARENA-BEIGE.png"
+          "precio": 1778087,
+          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_ARENA-BEIGE.png",
+          "precioFinanciado": 2288900
         },
         {
           "titulo": "Arena / Beige / Recto",
@@ -333,8 +352,9 @@
             "Almohadones": "Beige",
             "Respaldo": "Recto"
           },
-          "precio": 2170000,
-          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_ARENA-BEIGE.png"
+          "precio": 1778087,
+          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_ARENA-BEIGE.png",
+          "precioFinanciado": 2288900
         },
         {
           "titulo": "Arena / Tostado / Inclinado",
@@ -343,8 +363,9 @@
             "Almohadones": "Tostado",
             "Respaldo": "Inclinado"
           },
-          "precio": 2170000,
-          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_ARENA-TOSTADO.png"
+          "precio": 1778087,
+          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_ARENA-TOSTADO.png",
+          "precioFinanciado": 2288900
         },
         {
           "titulo": "Arena / Tostado / Recto",
@@ -353,8 +374,9 @@
             "Almohadones": "Tostado",
             "Respaldo": "Recto"
           },
-          "precio": 2170000,
-          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_ARENA-BEIGE.png"
+          "precio": 1778087,
+          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_ARENA-BEIGE.png",
+          "precioFinanciado": 2288900
         },
         {
           "titulo": "Negro Microtexturado / Beige / Inclinado",
@@ -363,8 +385,9 @@
             "Almohadones": "Beige",
             "Respaldo": "Inclinado"
           },
-          "precio": 2170000,
-          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_NEGRO-BEIGE.png"
+          "precio": 1778087,
+          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_NEGRO-BEIGE.png",
+          "precioFinanciado": 2288900
         },
         {
           "titulo": "Negro Microtexturado / Beige / Recto",
@@ -373,8 +396,9 @@
             "Almohadones": "Beige",
             "Respaldo": "Recto"
           },
-          "precio": 2170000,
-          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_ARENA-BEIGE.png"
+          "precio": 1778087,
+          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_ARENA-BEIGE.png",
+          "precioFinanciado": 2288900
         },
         {
           "titulo": "Negro Microtexturado / Gris oscuro / Inclinado",
@@ -383,8 +407,9 @@
             "Almohadones": "Gris oscuro",
             "Respaldo": "Inclinado"
           },
-          "precio": 2170000,
-          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_NEGRO-GRIS.png"
+          "precio": 1778087,
+          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_NEGRO-GRIS.png",
+          "precioFinanciado": 2288900
         },
         {
           "titulo": "Negro Microtexturado / Gris oscuro / Recto",
@@ -393,8 +418,9 @@
             "Almohadones": "Gris oscuro",
             "Respaldo": "Recto"
           },
-          "precio": 2170000,
-          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_ARENA-BEIGE.png"
+          "precio": 1778087,
+          "imagen": "/productos/img/sillon-3-Sillon_3_cuerpos_ARENA-BEIGE.png",
+          "precioFinanciado": 2288900
         }
       ]
     },
@@ -411,7 +437,8 @@
         "estado": "pendiente de confirmación",
         "textoOriginal": "Medidas"
       },
-      "precioLista": 1520000,
+      "precioLista": 1263129,
+      "precioFinanciado": 1626003,
       "precioEstado": "confirmado",
       "opciones": [
         {
@@ -437,8 +464,9 @@
             "Color": "Arena",
             "Almohadones": "Beige"
           },
-          "precio": 1520000,
-          "imagen": "/productos/img/reposera-reposera-arena-beige_84888c46-c3c9-4c98-b55d-9825ffe8cc6d.jpg"
+          "precio": 1263129,
+          "imagen": "/productos/img/reposera-reposera-arena-beige_84888c46-c3c9-4c98-b55d-9825ffe8cc6d.jpg",
+          "precioFinanciado": 1626003
         },
         {
           "titulo": "Arena / Tostado",
@@ -446,8 +474,9 @@
             "Color": "Arena",
             "Almohadones": "Tostado"
           },
-          "precio": 1520000,
-          "imagen": "/productos/img/reposera-Reposera_ARENA-TOSTADO_8a08edd9-b158-426b-999b-f6b379083719.png"
+          "precio": 1263129,
+          "imagen": "/productos/img/reposera-Reposera_ARENA-TOSTADO_8a08edd9-b158-426b-999b-f6b379083719.png",
+          "precioFinanciado": 1626003
         },
         {
           "titulo": "Negro Microtexturado / Gris oscuro",
@@ -455,8 +484,9 @@
             "Color": "Negro Microtexturado",
             "Almohadones": "Gris oscuro"
           },
-          "precio": 1520000,
-          "imagen": "/productos/img/reposera-Reposera_NEGRA-GRIS.png"
+          "precio": 1263129,
+          "imagen": "/productos/img/reposera-Reposera_NEGRA-GRIS.png",
+          "precioFinanciado": 1626003
         },
         {
           "titulo": "Negro Microtexturado / Beige",
@@ -464,8 +494,9 @@
             "Color": "Negro Microtexturado",
             "Almohadones": "Beige"
           },
-          "precio": 1520000,
-          "imagen": "/productos/img/reposera-Reposera_NEGRA-BEIGE_cd491743-994d-420e-a20a-2dd9c1f6dc76.png"
+          "precio": 1263129,
+          "imagen": "/productos/img/reposera-Reposera_NEGRA-BEIGE_cd491743-994d-420e-a20a-2dd9c1f6dc76.png",
+          "precioFinanciado": 1626003
         }
       ]
     },
@@ -486,7 +517,8 @@
         "profundidad": 60,
         "alturaTotal": 40
       },
-      "precioLista": 645000,
+      "precioLista": 528849,
+      "precioFinanciado": 680778,
       "precioEstado": "confirmado",
       "opciones": [
         {
@@ -503,16 +535,18 @@
           "opciones": {
             "Color": "Arena"
           },
-          "precio": 645000,
-          "imagen": "/productos/img/mesa-Mesa_ratona_BEIGE.png"
+          "precio": 528849,
+          "imagen": "/productos/img/mesa-Mesa_ratona_BEIGE.png",
+          "precioFinanciado": 680778
         },
         {
           "titulo": "Negro Microtexturado",
           "opciones": {
             "Color": "Negro Microtexturado"
           },
-          "precio": 645000,
-          "imagen": "/productos/img/mesa-Mesa_ratona_NEGRA.png"
+          "precio": 528849,
+          "imagen": "/productos/img/mesa-Mesa_ratona_NEGRA.png",
+          "precioFinanciado": 680778
         }
       ]
     },
