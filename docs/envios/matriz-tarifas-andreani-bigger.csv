@@ -1,0 +1,21 @@
+zona_id,zona_nombre,cp_cotizar,cp_alternativos,localidades_incluidas,S1_ars,S3_ars,Mesa_ars,Reposera_ars,Juego_ars,notas
+Z01,CABA,1425,"1414;1000;1428",CABA (Capital Federal),,,,,,
+Z02,AMBA Norte,1640,"1636;1643;1609;1642","Martínez, Olivos, San Isidro, Vicente López, Beccar",,,,,,
+Z03,AMBA Sur,1878,"1824;1870;1888;1842","Quilmes, Avellaneda, Lanús, Berazategui, Lomas",,,,,,Origen depósito cerca: útil como zona barata
+Z04,AMBA Oeste,1708,"1712;1706;1754;1765","Morón, Castelar, Ramos Mejía, San Justo, La Matanza",,,,,,
+Z05,La Plata y alrededores,1900,"1900;1925;1923","La Plata, City Bell, Gonnet",,,,,,
+Z06,Buenos Aires Interior - Costa,7600,"7600;7100;7600","Mar del Plata, Madariaga (aprox costa)",,,,,,
+Z07,Buenos Aires Interior - Sur,8000,"8000;8100",Bahía Blanca y zona,,,,,,
+Z08,Santa Fe - Rosario,2000,"2000;2120;2152","Rosario, Gran Rosario",,,,,,
+Z09,Santa Fe - Capital,3000,"3000;3016",Santa Fe Capital,,,,,,
+Z10,Entre Ríos,3100,"3100;3200","Paraná, Concordia (usar el CP más caro de los dos si difieren)",,,,,,
+Z11,Córdoba Capital,5000,"X5000;5000;X5022;5022",Córdoba Capital y alrededores cercanos,,,,,,Ya tenían prueba X5022
+Z12,Córdoba Interior,5800,"5800;5900",Río Cuarto y zona sur Córdoba,,,,,,
+Z13,Cuyo - Mendoza,5500,"5500;5501;5519",Mendoza Capital / Gran Mendoza,,,,,,
+Z14,Cuyo - San Juan / San Luis,5400,"5400;5700","San Juan; San Luis — cotizar el más caro de los dos",,,,,,
+Z15,NOA - Tucumán,4000,"4000;4107",San Miguel de Tucumán,,,,,,
+Z16,NOA - Salta / Jujuy,4400,"4400;4600","Salta; Jujuy — cotizar el más caro",,,,,,
+Z17,NEA - Chaco / Corrientes,3500,"3500;3400","Resistencia; Corrientes — cotizar el más caro",,,,,,
+Z18,NEA - Misiones,3300,"3300;3300",Posadas,,,,,,
+Z19,Patagonia Norte,8300,"8300;8400","Neuquén; Bariloche — cotizar el más caro",,,,,,
+Z20,Patagonia Sur / Extremo,9410,"9000;9400;9410","Comodoro; Río Gallegos; Ushuaia — cotizar Ushuaia (el más caro)",,,,,,"Si 9410 falla, probar 9410 Ushuaia / 9400"

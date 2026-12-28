@@ -32,13 +32,13 @@ body {
 	letter-spacing: 0.6px;
 	list-style: none;
 	display: flex;
-	font-size: 13px;
+	font-size: 12px;
 	margin: 0 0 0 auto;
 	padding: 0;
 	align-items: center;
 	justify-content: center;
 	text-align: center;
-	gap: 8px;
+	gap: 4px;
 }
 
 .navBar .listBar li {
@@ -72,6 +72,13 @@ body {
 	margin: 0;
 }
 
+.navBar .listBar .iluminacion a {
+	position: relative;
+}
+
+.navBar .listBar .navNew {
+	display: none;
+}
 .navBar a {
 	text-decoration: none;
 	color: black;
@@ -818,6 +825,40 @@ main {
 		margin: 0;
 		padding: 0;
 	}
+
+	.navBar .listBar .iluminacion a {
+		align-items: center;
+		gap: 7px;
+	}
+
+	.navBar .listBar .navNew {
+		display: inline-block;
+		position: static;
+		transform: none;
+		left: auto;
+		top: auto;
+		order: 2;
+		margin: 0;
+		font-size: 10px;
+		font-weight: 700;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: #1d2b24;
+		line-height: 1;
+		pointer-events: none;
+		white-space: nowrap;
+	}
+
+	.navBar .listBar .iluminacion a p {
+		order: 1;
+		font-weight: 400;
+	}
+
+	.navBar .listBar .iluminacion a[aria-current="page"],
+	.navBar .listBar .iluminacion a[aria-current="page"] p {
+		font-weight: 400;
+	}
+
 
 	.navBar .listBar li:not(.contact) a {
 		background: transparent;

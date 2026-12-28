@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Título Tipos de pérgolas — opciones</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;0,900;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+	/* Paleta del sitio: #111 texto, #777/#888 secundario, #d4d4d0 bordes, #fff fondo */
+	body { margin: 0; font-family: Roboto, sans-serif; background: #ecebe7; color: #111; }
+	.opt { background: #fff; margin: 24px auto; max-width: 1100px; padding: 72px 40px; border-radius: 14px; position: relative; }
+	.tag { position: absolute; top: 16px; left: 20px; font-size: 13px; font-weight: 700; letter-spacing: .1em; color: #b0aea8; }
+
+	/* A — Contraste de tamaño: Fija / o / Móvil */
+	.a { text-align: center; }
+	.a h2 { margin: 0; display: flex; justify-content: center; align-items: baseline; gap: 22px; }
+	.a .big { font-size: 88px; font-weight: 900; letter-spacing: -0.03em; line-height: 1; }
+	.a .o { font-size: 34px; font-weight: 300; font-style: italic; color: #999; }
+	.a p { margin: 18px 0 0; font-size: 13px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: #888; }
+
+	/* B — Contraste de peso: Fija negro / móvil liviano */
+	.b { text-align: left; }
+	.b .kicker { font-size: 18px; color: #777; margin: 0 0 8px; }
+	.b h2 { margin: 0; font-size: 80px; line-height: 1; letter-spacing: -0.03em; }
+	.b h2 strong { font-weight: 900; }
+	.b h2 span { font-weight: 300; color: #9a9a96; }
+	.b .rule { width: 56px; height: 3px; background: #111; margin-top: 24px; }
+
+	/* C — Frase con palabra grande */
+	.c { text-align: center; }
+	.c .small { display: block; font-size: 22px; font-weight: 400; color: #777; }
+	.c .huge { display: block; font-size: 104px; font-weight: 900; letter-spacing: -0.04em; line-height: .95; margin: 6px 0; }
+	.c .small2 { display: block; font-size: 22px; font-weight: 400; color: #777; }
+
+	/* D — Dos columnas enfrentadas */
+	.d h2 { margin: 0; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 32px; }
+	.d .col { text-align: center; }
+	.d .col b { display: block; font-size: 72px; font-weight: 900; letter-spacing: -0.03em; line-height: 1; }
+	.d .col small { display: block; margin-top: 10px; font-size: 14px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: #888; }
+	.d .vs { width: 56px; height: 56px; border-radius: 50%; border: 1px solid #d4d4d0; display: grid; place-items: center; font-size: 20px; font-style: italic; font-weight: 300; color: #888; }
+</style>
+</head>
+<body>
+
+<section class="opt a">
+	<span class="tag">A</span>
+	<h2><span class="big">Fija</span><span class="o">o</span><span class="big">Móvil</span></h2>
+	<p>La diferencia está en las lamas</p>
+</section>
+
+<section class="opt b">
+	<span class="tag">B</span>
+	<p class="kicker">Tipos de pérgolas</p>
+	<h2><strong>Fija</strong> <span>o móvil.</span></h2>
+	<div class="rule"></div>
+</section>
+
+<section class="opt c">
+	<span class="tag">C</span>
+	<h2>
+		<span class="small">La diferencia está en las</span>
+		<span class="huge">Lamas</span>
+		<span class="small2">fijas o motorizadas</span>
+	</h2>
+</section>
+
+<section class="opt d">
+	<span class="tag">D</span>
+	<h2>
+		<span class="col"><b>Fija</b><small>Lamas fijas</small></span>
+		<span class="vs">o</span>
+		<span class="col"><b>Móvil</b><small>Lamas motorizadas</small></span>
+	</h2>
+</section>
+
+</body>
+</html>
