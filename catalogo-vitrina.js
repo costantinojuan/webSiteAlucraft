@@ -14,7 +14,6 @@
   var juego;
   var pieces = [];
   var juegoSelected = {};
-  var juegoQty = 1;
 
   function normalize(value) {
     return String(value || "")
@@ -279,20 +278,7 @@
     return html;
   }
 
-  function qtyControlsHtml(qty) {
-    var minusDisabled = qty <= 1 ? " disabled" : "";
-    return (
-      '<button type="button" class="juegoQtyBtn" data-qty="-1" aria-label="Restar"' +
-      minusDisabled +
-      ">−</button>" +
-      '<span class="juegoQtyValue">' +
-      qty +
-      "</span>" +
-      '<button type="button" class="juegoQtyBtn" data-qty="1" aria-label="Sumar">+</button>'
-    );
-  }
-
-  function consultUrl(nombre, selected, qty) {
+  function consultUrl(nombre, selected) {
     var lines = ["Hola! Quiero consultar por " + nombre + "."];
     var options = [];
     for (var name in selected) {
@@ -300,7 +286,6 @@
       options.push(name + ": " + selected[name]);
     }
     if (options.length) lines.push(options.join("\n"));
-    lines.push("Cantidad: " + qty);
     var phone = (catalog && catalog.whatsapp) || "5491132122439";
     return "https://wa.me/" + phone + "?text=" + encodeURIComponent(lines.join("\n"));
   }
@@ -318,7 +303,6 @@
     var variant = findVariant(juego, juegoSelected);
     var price = priceOf(variant, juego);
     var img = imageFor(juego, juegoSelected);
-    juegoQty = Math.max(1, juegoQty);
     var html = "";
     html += '<div class="juegoBuyMedia">';
     html +=
@@ -339,9 +323,6 @@
       html += "<strong>" + formatARS(price) + "</strong>";
       html += "</div>";
     }
-    html += '<div class="juegoBuyQty">';
-    html += "<span>Cantidad</span>";
-    html += '<div class="juegoQty">' + qtyControlsHtml(juegoQty) + "</div></div>";
     html += '<button type="submit" class="juegoBuySubmit">Consultar por WhatsApp</button>';
     html += "</form>";
     juegoRoot.innerHTML = html;
@@ -357,7 +338,6 @@
     for (var i = 0; i < pieces.length; i++) {
       var card = pieces[i];
       var variant = findVariant(card.product, card.selected);
-      card.quantity = Math.max(1, card.quantity);
       var price = priceOf(variant, card.product);
       var img = imageFor(card.product, card.selected);
       html += '<form class="piezaCard" data-piece="' + i + '">';
@@ -373,12 +353,10 @@
       html += optionsHtml(card.product, card.selected, true);
       if (price != null) {
         html +=
-          '<div class="piezaCardPrice"><span>Precio unitario</span><strong>' +
+          '<div class="piezaCardPrice"><span>Precio</span><strong>' +
           formatARS(price) +
           "</strong></div>";
       }
-      html += '<div class="piezaCardQty"><span>Cantidad</span>';
-      html += '<div class="piezaQty">' + qtyControlsHtml(card.quantity) + "</div></div>";
       html += '<button type="submit" class="juegoBuySubmit">Consultar por WhatsApp</button>';
       html += "</div></form>";
     }
@@ -391,19 +369,12 @@
       event.preventDefault();
       reconcileSelection(juego, juegoSelected, swatch.getAttribute("data-option"), swatch.getAttribute("data-value"));
       renderJuego();
-      return;
-    }
-    var qtyBtn = event.target.closest("[data-qty]");
-    if (qtyBtn) {
-      event.preventDefault();
-      juegoQty = Math.max(1, juegoQty + Number(qtyBtn.getAttribute("data-qty")));
-      renderJuego();
     }
   }
 
   function onJuegoSubmit(event) {
     event.preventDefault();
-    openConsult(consultUrl(juego.nombre, juegoSelected, juegoQty));
+    openConsult(consultUrl(juego.nombre, juegoSelected));
   }
 
   function onPiezaClick(event) {
@@ -416,13 +387,6 @@
       event.preventDefault();
       reconcileSelection(card.product, card.selected, swatch.getAttribute("data-option"), swatch.getAttribute("data-value"));
       renderPiezas();
-      return;
-    }
-    var qtyBtn = event.target.closest("[data-qty]");
-    if (qtyBtn) {
-      event.preventDefault();
-      card.quantity = Math.max(1, card.quantity + Number(qtyBtn.getAttribute("data-qty")));
-      renderPiezas();
     }
   }
 
@@ -432,7 +396,7 @@
     event.preventDefault();
     var card = pieces[Number(form.getAttribute("data-piece"))];
     if (!card) return;
-    openConsult(consultUrl(card.product.nombre, card.selected, card.quantity));
+    openConsult(consultUrl(card.product.nombre, card.selected));
   }
 
   function mount(data) {
@@ -447,8 +411,7 @@
       else if (prod.rol === "pieza") {
         pieces.push({
           product: prod,
-          selected: firstSelection(prod),
-          quantity: 1
+          selected: firstSelection(prod)
         });
       }
     }

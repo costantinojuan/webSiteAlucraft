@@ -13,7 +13,6 @@
   var cards = [];
   var current;
   var selected = {};
-  var qty = 1;
 
   function escapeHtml(value) {
     return String(value == null ? "" : value)
@@ -93,7 +92,7 @@
     return (variant && variant.imagen) || "";
   }
 
-  function consultUrl(nombre, selection, quantity) {
+  function consultUrl(nombre, selection) {
     var lines = ["Hola! Quiero consultar por " + nombre + "."];
     var options = [];
     for (var name in selection) {
@@ -101,7 +100,6 @@
       options.push(name + ": " + selection[name]);
     }
     if (options.length) lines.push(options.join("\n"));
-    lines.push("Cantidad: " + quantity);
     var phone = (catalog && catalog.whatsapp) || "5491132122439";
     return "https://wa.me/" + phone + "?text=" + encodeURIComponent(lines.join("\n"));
   }
@@ -112,18 +110,6 @@
       return;
     }
     window.open(url, "_blank", "noopener");
-  }
-
-  function qtyControlsHtml(quantity) {
-    return (
-      '<button type="button" class="juegoQtyBtn" data-qty="-1" aria-label="Restar"' +
-      (quantity <= 1 ? " disabled" : "") +
-      ">−</button>" +
-      '<span class="juegoQtyValue">' +
-      quantity +
-      "</span>" +
-      '<button type="button" class="juegoQtyBtn" data-qty="1" aria-label="Sumar">+</button>'
-    );
   }
 
   function optionsHtml(product, selection, compact) {
@@ -197,7 +183,6 @@
     for (var i = 0; i < cards.length; i++) {
       var card = cards[i];
       var product = card.product;
-      card.quantity = Math.max(1, card.quantity || 1);
       var img = imageFor(product, card.selected);
       html += '<form class="piezaCard" data-ilu-piece="' + i + '">';
       html += '<div class="piezaCardMedia">';
@@ -221,9 +206,6 @@
         "</a></h3>";
       html += '<p class="piezaCardLead">' + escapeHtml(product.textoTarjeta || "") + "</p>";
       html += optionsHtml(product, card.selected, true);
-      html += '<div class="piezaCardQty"><span>Cantidad</span><div class="piezaQty">';
-      html += qtyControlsHtml(card.quantity);
-      html += "</div></div>";
       html += '<button type="submit" class="juegoBuySubmit">Consultar por WhatsApp</button>';
       html += "</div></form>";
     }
@@ -270,10 +252,6 @@
     if (current.descripcion) {
       html += '<div class="iluDescription"><p>' + escapeHtml(current.descripcion) + "</p></div>";
     }
-    html += '<div class="iluQtyRow"><label for="iluQty">Cantidad</label>';
-    html +=
-      '<input id="iluQty" name="qty" type="number" min="1" max="99" value="' + qty + '">';
-    html += "</div>";
     html += '<button type="submit" class="iluAddBtn">Consultar por WhatsApp</button>';
     html += "</form></div>";
     productRoot.innerHTML = html;
@@ -292,13 +270,6 @@
         event.preventDefault();
         card.selected[opt.getAttribute("data-option")] = opt.getAttribute("data-value");
         renderCatalog();
-        return;
-      }
-      var qtyBtn = event.target.closest("[data-qty]");
-      if (qtyBtn) {
-        event.preventDefault();
-        card.quantity = Math.max(1, Math.min(99, card.quantity + Number(qtyBtn.getAttribute("data-qty"))));
-        renderCatalog();
       }
     });
     catalogRoot.addEventListener("submit", function (event) {
@@ -307,7 +278,7 @@
       event.preventDefault();
       var card = cards[Number(form.getAttribute("data-ilu-piece"))];
       if (!card) return;
-      openConsult(consultUrl(card.product.nombre, card.selected, card.quantity));
+      openConsult(consultUrl(card.product.nombre, card.selected));
     });
   }
 
@@ -319,18 +290,11 @@
       selected[opt.getAttribute("data-option")] = opt.getAttribute("data-value");
       renderProduct();
     });
-    productRoot.addEventListener("input", function (event) {
-      if (event.target && event.target.id === "iluQty") {
-        qty = Math.max(1, Math.min(99, parseInt(event.target.value, 10) || 1));
-      }
-    });
     productRoot.addEventListener("submit", function (event) {
       if (!event.target || event.target.id !== "iluBuyForm") return;
       event.preventDefault();
       if (!current) return;
-      var input = document.getElementById("iluQty");
-      if (input) qty = Math.max(1, Math.min(99, parseInt(input.value, 10) || 1));
-      openConsult(consultUrl(current.nombre, selected, qty));
+      openConsult(consultUrl(current.nombre, selected));
     });
   }
 
@@ -354,12 +318,11 @@
             return prod.handle === handle;
           })[0] || null;
           selected = firstSelection(current);
-          qty = 1;
           renderProduct();
           return;
         }
         cards = luminarias().map(function (product) {
-          return { product: product, selected: firstSelection(product), quantity: 1 };
+          return { product: product, selected: firstSelection(product) };
         });
         bindCatalog();
         renderCatalog();

@@ -2,6 +2,7 @@
 config.mail.php
 error_log
 .dev.vars
+.cloudflare-dns-token
 .wrangler/
 
 # macOS

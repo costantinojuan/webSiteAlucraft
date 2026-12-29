@@ -824,48 +824,10 @@ main {
 	color: #111;
 }
 
-.juegoBuyQty {
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	gap: 16px;
-	margin: 22px 0 16px;
-	font-size: 14px;
-}
-
-.juegoQty {
-	display: inline-flex;
-	align-items: center;
-	border: 1px solid #ddd;
-	border-radius: 10px;
-	overflow: hidden;
-}
-
-.juegoQtyBtn {
-	width: 40px;
-	height: 40px;
-	border: 0;
-	background: #fff;
-	font-size: 20px;
-	line-height: 1;
-	cursor: pointer;
-}
-
-.juegoQtyBtn:disabled {
-	opacity: 0.35;
-	cursor: not-allowed;
-}
-
-.juegoQtyValue {
-	min-width: 28px;
-	text-align: center;
-	font-size: 15px;
-	font-weight: 500;
-}
-
 .juegoBuySubmit {
 	width: 100%;
 	height: 52px;
+	margin-top: 16px;
 	border: 0;
 	border-radius: 10px;
 	background: #111;
@@ -983,17 +945,13 @@ main {
 	margin-bottom: 8px;
 }
 
-.piezaCardPrice,
-.piezaCardQty {
+.piezaCardPrice {
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
 	gap: 12px;
 	font-size: 13px;
 	color: #777;
-}
-
-.piezaCardPrice {
 	margin-top: auto;
 	padding-top: 12px;
 	border-top: 1px solid #ececec;
@@ -1003,24 +961,6 @@ main {
 	font-size: 18px;
 	font-weight: 700;
 	color: #111;
-}
-
-.piezaCardQty {
-	margin: 12px 0 14px;
-}
-
-.piezaQty {
-	display: inline-flex;
-	align-items: center;
-	background: #f2f2f2;
-	border-radius: 999px;
-	overflow: hidden;
-}
-
-.piezaQty .juegoQtyBtn,
-.piezaQty .juegoQtyValue {
-	background: transparent;
-	border: 0;
 }
 
 .juegoSwatch--sm {
