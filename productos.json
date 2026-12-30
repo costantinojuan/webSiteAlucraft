@@ -29,7 +29,7 @@
         "estado": "pendiente de confirmación",
         "textoOriginal": "Incluye 1 Sillón 3 cuerpos 2 Sillones 1 cuerpo 1 Mesa ratona"
       },
-      "precioLista": 4152393,
+      "precioLista": 3999999,
       "precioFinanciado": 5345302,
       "precioEstado": "confirmado",
       "opciones": [
@@ -64,7 +64,7 @@
             "Almohadones": "Gris oscuro",
             "Respaldo": "Inclinado"
           },
-          "precio": 4152393,
+          "precio": 3999999,
           "imagen": "/productos/img/juego-Juego_living_NEGRO-GRIS.png",
           "precioFinanciado": 5345302
         },
@@ -75,7 +75,7 @@
             "Almohadones": "Gris oscuro",
             "Respaldo": "Recto"
           },
-          "precio": 4152393,
+          "precio": 3999999,
           "imagen": "/productos/img/juego-Juego_living_NEGRO-GRIS.png",
           "precioFinanciado": 5345302
         },
@@ -86,7 +86,7 @@
             "Almohadones": "Beige",
             "Respaldo": "Inclinado"
           },
-          "precio": 4152393,
+          "precio": 3999999,
           "imagen": "/productos/img/juego-Juego_living_NEGRO-BEIGE.png",
           "precioFinanciado": 5345302
         },
@@ -97,7 +97,7 @@
             "Almohadones": "Beige",
             "Respaldo": "Recto"
           },
-          "precio": 4152393,
+          "precio": 3999999,
           "imagen": "/productos/img/juego-Juego_living_NEGRO-GRIS.png",
           "precioFinanciado": 5345302
         },
@@ -108,7 +108,7 @@
             "Almohadones": "Beige",
             "Respaldo": "Inclinado"
           },
-          "precio": 4152393,
+          "precio": 3999999,
           "imagen": "/productos/img/juego-Juego_living_ARENA-BEIGE.png",
           "precioFinanciado": 5345302
         },
@@ -119,7 +119,7 @@
             "Almohadones": "Beige",
             "Respaldo": "Recto"
           },
-          "precio": 4152393,
+          "precio": 3999999,
           "imagen": "/productos/img/juego-Juego_living_NEGRO-GRIS.png",
           "precioFinanciado": 5345302
         },
@@ -130,7 +130,7 @@
             "Almohadones": "Tostado",
             "Respaldo": "Inclinado"
           },
-          "precio": 4152393,
+          "precio": 3999999,
           "imagen": "/productos/img/juego-Juego_living_ARENA-TOSTADO.png",
           "precioFinanciado": 5345302
         },
@@ -141,7 +141,7 @@
             "Almohadones": "Tostado",
             "Respaldo": "Recto"
           },
-          "precio": 4152393,
+          "precio": 3999999,
           "imagen": "/productos/img/juego-Juego_living_NEGRO-GRIS.png",
           "precioFinanciado": 5345302
         }

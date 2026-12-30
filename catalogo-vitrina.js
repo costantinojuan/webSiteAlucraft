@@ -439,7 +439,7 @@
     juegoRoot = document.getElementById("juegoBuy");
     piezasRoot = document.getElementById("piezasBuy");
     if (!juegoRoot && !piezasRoot && !document.getElementById("heroPrice")) return;
-    fetch("/productos.json?v=precios1")
+    fetch("/productos.json?v=precios2")
       .then(function (res) {
         if (!res.ok) throw new Error("catalogo " + res.status);
         return res.json();
